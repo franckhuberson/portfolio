@@ -47,6 +47,7 @@
                     </a>
                 </li>
             </ul>
+            <div class="nav-tools"><span class="availability">● Disponible pour projets</span><button class="theme-toggle" type="button" aria-label="Changer le thème"></button></div>
 
         </nav>
 
@@ -177,10 +178,15 @@
                 Projets Récents
             </h2>
 
+            <div class="project-filters" aria-label="Filtrer les projets">
+                <button class="filter-btn active" type="button" data-filter="all">Tous</button>
+                <button class="filter-btn" type="button" data-filter="web">Web</button>
+                <button class="filter-btn" type="button" data-filter="data">Data &amp; IA</button>
+            </div>
             <div class="project-grid">
 
                 <article
-                    class="project-card"
+                    class="project-card" data-category="web"
                     data-aos="fade-up">
 
                     <img
@@ -202,7 +208,7 @@
                 </article>
 
                 <article
-                    class="project-card"
+                    class="project-card" data-category="web"
                     data-aos="fade-up">
 
                     <img
@@ -223,7 +229,7 @@
                 </article>
 
                 <article
-                    class="project-card"
+                    class="project-card" data-category="data"
                     data-aos="fade-up">
 
                     <img
@@ -262,6 +268,9 @@
                 <i class="fab fa-linkedin-in"></i>
 
             </a>
+
+            <a href="mailto:mrkangah999@gmail.com" aria-label="Envoyer un e-mail"><i class="fas fa-envelope"></i></a>
+            <a href="https://wa.me/2250749000009" target="_blank" rel="noopener noreferrer" aria-label="Contacter sur WhatsApp"><i class="fab fa-whatsapp"></i></a>
 
         </div>
 
