@@ -5,18 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Franck Huberson KANGAH | Développeur Full Stack & Data Scientist</title>
+    <title>Franck Huberson KANGAH | Data Analyst &amp; Big Data</title>
 
     <meta name="description"
-        content="Portfolio de Franck Huberson KANGAH, Développeur Full Stack et Data Scientist spécialisé en développement web, Big Data et Intelligence Artificielle.">
+        content="Portfolio de Franck Huberson KANGAH, Data Analyst junior spécialisé en Big Data, analyse de données, reporting et développement d'applications web.">
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
 
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <link rel="stylesheet"
-        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 </head>
 
 <body>
@@ -27,27 +26,27 @@
         <nav class="navbar">
 
             <div class="logo">
-                <a href="index.html">Franck Dev</a>
+                <a href="index.html">Franck KANGAH</a>
             </div>
 
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+            <button class="hamburger" type="button" aria-label="Ouvrir le menu" aria-controls="site-navigation" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
 
-            <ul class="nav-links">
+            <ul class="nav-links" id="site-navigation">
                 <li><a href="index.html" class="active">Accueil</a></li>
                 <li><a href="a_propos.html">À propos</a></li>
                 <li><a href="projets.html">Projets</a></li>
                 <li>
                     <a href="fichiers/KANGAH_Franck_Huberson_CV.pdf"
-                        target="_blank">
+                        target="_blank" rel="noopener noreferrer">
                         CV
                     </a>
                 </li>
             </ul>
-            <div class="nav-tools"><span class="availability">● Disponible pour projets</span><button class="theme-toggle" type="button" aria-label="Changer le thème"></button></div>
+            <div class="nav-tools"><span class="availability">Data · Big Data · IA</span><button class="theme-toggle" type="button" aria-label="Changer le thème"></button></div>
 
         </nav>
 
@@ -58,36 +57,32 @@
 
         <section class="hero">
 
-            <div class="hero-text" data-aos="fade-right">
+            <div class="hero-text">
 
                 <h1>Franck Huberson KANGAH</h1>
 
                 <h2>
-                    Développeur Full Stack
+                    Data Analyst
                     <span>|</span>
-                    Data Scientist
+                    Big Data &amp; IA
                 </h2>
 
                 <p>
-                    Passionné par les technologies numériques,
-                    le Big Data et l'intelligence artificielle,
-                    je développe des applications web modernes
-                    et exploite les données pour créer des solutions
-                    innovantes à forte valeur ajoutée.
+                    Titulaire d'un Master en Big Data Analytics, je m'intéresse
+                    à la collecte, au traitement et à l'analyse de données
+                    pour produire des indicateurs utiles à la décision.
                 </p>
 
                 <p>
-                    Mes compétences couvrent le développement web,
-                    l'analyse de données, le Machine Learning
-                    et la conception de solutions numériques
-                    adaptées aux besoins des entreprises.
+                    J'associe l'analyse de données à mon expérience en développement
+                    web pour concevoir des outils et applications métier utiles.
                 </p>
 
                 <div class="hero-buttons">
 
                     <a href="projets.html" class="btn">
-                        <i class="fas fa-code"></i>
-                        Voir mes projets
+                        <i class="fas fa-chart-line"></i>
+                        Voir mes projets data
                     </a>
 
                     <a href="fichiers/KANGAH_Franck_Huberson_CV.pdf"
@@ -99,11 +94,16 @@
 
                     </a>
 
+                    <a href="https://wa.me/2250749000009?text=Bonjour%20Franck%2C%20je%20vous%20contacte%20au%20sujet%20d%E2%80%99une%20opportunit%C3%A9%20en%20data." target="_blank" rel="noopener noreferrer" class="btn secondary">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        Me contacter sur WhatsApp
+                    </a>
+
                 </div>
 
             </div>
 
-            <div class="hero-image" data-aos="fade-left">
+            <div class="hero-image">
 
                 <img
                     src="images/photo.jpeg"
@@ -115,53 +115,46 @@
 
         <!-- COMPETENCES -->
 
-        <section class="skills">
+        <section class="skills home-skills">
 
-            <h2 data-aos="fade-up">
+            <h2>
                 Mes Compétences
             </h2>
 
             <div class="skills-grid">
 
-                <div class="skill-card" data-aos="zoom-in">
+                <div class="skill-card">
 
                     <i class="fas fa-code"></i>
 
                     <h3>Développement Web</h3>
 
                     <p>
-                        React, Next.js, Laravel,
-                        Node.js, HTML5, CSS3,
-                        JavaScript.
+                        HTML, CSS, JavaScript, React, Node.js et Docker.
                     </p>
 
                 </div>
 
-                <div class="skill-card" data-aos="zoom-in">
+                <div class="skill-card">
 
                     <i class="fas fa-database"></i>
 
                     <h3>Data Science</h3>
 
                     <p>
-                        Python, SQL,
-                        Machine Learning,
-                        Big Data Analytics.
+                        Python, SQL, Jupyter, pandas, NumPy et analyse de données.
                     </p>
 
                 </div>
 
-                <div class="skill-card" data-aos="zoom-in">
+                <div class="skill-card">
 
                     <i class="fas fa-chart-line"></i>
 
                     <h3>Analyse de Données</h3>
 
                     <p>
-                        Excel,
-                        Power BI,
-                        Visualisation de données
-                        et reporting.
+                        Power BI, Excel, reporting, KoboToolbox et Google Forms.
                     </p>
 
                 </div>
@@ -174,77 +167,74 @@
 
         <section class="projects">
 
-            <h2 data-aos="fade-up">
+            <h2>
                 Projets Récents
             </h2>
 
             <div class="project-filters" aria-label="Filtrer les projets">
-                <button class="filter-btn active" type="button" data-filter="all">Tous</button>
-                <button class="filter-btn" type="button" data-filter="web">Web</button>
-                <button class="filter-btn" type="button" data-filter="data">Data &amp; IA</button>
+                <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Tous</button>
+                <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+                <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data &amp; IA</button>
             </div>
             <div class="project-grid">
 
                 <article
-                    class="project-card" data-category="web"
-                    data-aos="fade-up">
+                    class="project-card" data-category="data">
+
+                    <img
+                        src="images/projet3.png"
+                        alt="Projet de détection de transactions de blanchiment">
+
+                    <div class="project-content">
+
+                        <h3>Détection de transactions de blanchiment</h3>
+
+                        <p>
+                            Projet de Master sur SAML-D (9,5 millions de transactions), avec
+                            LightGBM pour la notation et GAT pour étudier les relations suspectes.
+                        </p>
+                        <a href="https://github.com/franckhuberson/lcb-ft" target="_blank" rel="noopener noreferrer" class="btn">Voir le dépôt GitHub</a>
+
+                    </div>
+
+                </article>
+
+                <article
+                    class="project-card" data-category="web">
+
+                    <img
+                        src="images/projet2.png"
+                        alt="Application de calcul de moyenne trimestrielle">
+
+                    <div class="project-content">
+
+                        <h3>Calcul de moyenne trimestrielle</h3>
+
+                        <p>
+                            Application Vue.js où les élèves saisissent notes et coefficients,
+                            calculent moyennes et mentions, puis génèrent un bulletin imprimable.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article
+                    class="project-card" data-category="web">
 
                     <img
                         src="images/projet1.png"
-                        alt="Amaya News">
+                        alt="Plateforme d'actualités Amaya News">
 
                     <div class="project-content">
 
                         <h3>Amaya News</h3>
 
                         <p>
-                            Plateforme d'actualités
-                            moderne développée
-                            avec React et FastAPI utilisant une base de données MongoDB.
+                            Plateforme d'actualités d'entreprise pour collecter, traduire,
+                            modifier et publier des articles. Démo en vidéo; code source privé.
                         </p>
-
-                    </div>
-
-                </article>
-
-                <article
-                    class="project-card" data-category="web"
-                    data-aos="fade-up">
-
-                    <img
-                        src="images/projet2.png"
-                        alt="E-commerce">
-
-                    <div class="project-content">
-
-                        <h3>E-commerce</h3>
-
-                        <p>
-                            Application de commerce fesant la promotion des produits
-                            artisanaux fabriqués en côte d'Ivoire.
-                        </p>
-
-                    </div>
-
-                </article>
-
-                <article
-                    class="project-card" data-category="data"
-                    data-aos="fade-up">
-
-                    <img
-                        src="images/projet3.png"
-                        alt="Big Data">
-
-                    <div class="project-content">
-
-                        <h3>Projet Big Data</h3>
-
-                        <p>
-                            Optimisation d'un système
-                            de détection de blanchiment
-                            avec LightGBM et GAT.
-                        </p>
+                        <a href="projets.html" class="btn secondary">Voir la démonstration</a>
 
                     </div>
 
@@ -263,23 +253,25 @@
         <div class="social-icons">
 
             <a href="https://www.linkedin.com/in/franck-huberson-kangah-142415282"
-                target="_blank">
+                target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de Franck Huberson KANGAH">
 
                 <i class="fab fa-linkedin-in"></i>
 
             </a>
 
-            <a href="mailto:mrkangah999@gmail.com" aria-label="Envoyer un e-mail"><i class="fas fa-envelope"></i></a>
+            <a href="mailto:kouadio.kangah@uvci.edu.ci" aria-label="Envoyer un e-mail à kouadio.kangah@uvci.edu.ci"><i class="fas fa-envelope" aria-hidden="true"></i></a>
             <a href="https://wa.me/2250749000009" target="_blank" rel="noopener noreferrer" aria-label="Contacter sur WhatsApp"><i class="fab fa-whatsapp"></i></a>
 
         </div>
 
+        <p class="footer-email"><a href="mailto:kouadio.kangah@uvci.edu.ci">kouadio.kangah@uvci.edu.ci</a></p>
+
         <p>
-            © 2026 Franck Huberson KANGAH
+            © <span data-current-year></span> Franck Huberson KANGAH
         </p>
 
         <p>
-            Développeur Full Stack & Data Scientist
+            Data Analyst junior · Big Data · Développement web
         </p>
 
     </footer>
@@ -287,15 +279,6 @@
     <!-- JS -->
 
     <script src="js/main.js"></script>
-
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-    <script>
-        AOS.init({
-            duration: 1000,
-            once: true
-        });
-    </script>
 
 </body>
 

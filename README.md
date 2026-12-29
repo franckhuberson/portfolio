@@ -1,28 +1,19 @@
-#  Franck Huberson KANGAH - Portfolio
+# Portfolio de Franck Huberson KANGAH
 
-> Développeur Full Stack & Data Scientist
+Portfolio statique en français présentant mon parcours et mes projets en analyse de données, Big Data et développement web.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/franck-huberson-kangah-142415282)
+## Contenu
 
-##  À propos
+- `index.html` : profil, compétences et projets mis en avant
+- `a_propos.html` : formation, expérience et outils
+- `projets.html` : projets détaillés et démonstration vidéo d'Amaya News
+- `fichiers/` : CV téléchargeable
 
-Portfolio professionnel présentant mes compétences en développement web, data science et intelligence artificielle. Ce site moderne et responsive met en valeur mes projets et mon expertise technique.
+Le dépôt du projet de détection de transactions de blanchiment est public : [franckhuberson/lcb-ft](https://github.com/franckhuberson/lcb-ft).
+Amaya News a été réalisé pour une entreprise. Sa démonstration est fournie en vidéo et son code source reste privé.
 
-##  Fonctionnalités
+## Hébergement
 
--  **Design moderne** avec dégradés et animations fluides
--  **Responsive** - S'adapte parfaitement à tous les écrans
--  **Animations** au scroll avec AOS.js
--  **Menu hamburger** sur mobile
--  **Effets de survol** élégants
--  **Mode sombre** par défaut
+Le site ne nécessite ni compilation ni serveur applicatif. Publier le contenu de ce dossier sur un hébergeur de sites statiques (par exemple GitHub Pages, Netlify ou Cloudflare Pages), en choisissant ce dossier comme racine du site.
 
-##  Technologies utilisées
-
-| Technologie | Description |
-|-------------|-------------|
-| HTML5 | Structure sémantique |
-| CSS3 | Design moderne avec variables CSS |
-| JavaScript | Interactions et animations |
-| AOS.js | Animations au scroll |
-| Font Awesome | Icônes vectorielles |
+Les icônes et les polices utilisent des CDN externes; leur chargement dépend donc de l'accès réseau du visiteur.

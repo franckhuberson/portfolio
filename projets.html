@@ -9,15 +9,14 @@
     <title>Mes Projets | Franck Huberson KANGAH</title>
 
     <meta name="description"
-        content="Découvrez les projets de Franck Huberson KANGAH en développement web, Big Data et Data Science.">
+        content="Découvrez les projets de Franck Huberson KANGAH en analyse de données, Big Data et développement web.">
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <link rel="stylesheet"
-        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 </head>
 
 <body>
@@ -32,24 +31,24 @@
                 <a href="index.html">Franck KANGAH</a>
             </div>
 
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+            <button class="hamburger" type="button" aria-label="Ouvrir le menu" aria-controls="site-navigation" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
 
-            <ul class="nav-links">
+            <ul class="nav-links" id="site-navigation">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="a_propos.html">À propos</a></li>
                 <li><a href="projets.html" class="active">Projets</a></li>
                 <li>
                     <a href="fichiers/KANGAH_Franck_Huberson_CV.pdf"
-                       target="_blank">
+                       target="_blank" rel="noopener noreferrer">
                         CV
                     </a>
                 </li>
             </ul>
-            <div class="nav-tools"><span class="availability">● Disponible pour projets</span><button class="theme-toggle" type="button" aria-label="Changer le thème"></button></div>
+            <div class="nav-tools"><span class="availability">Recherche stage / emploi en data</span><button class="theme-toggle" type="button" aria-label="Changer le thème"></button></div>
 
         </nav>
 
@@ -59,9 +58,9 @@
 
     <section class="hero">
 
-        <div class="hero-text" data-aos="fade-right">
+        <div class="hero-text">
 
-            <h1>Mes Projets</h1>
+            <h1>Projets data &amp; développement</h1>
 
             <p>
                 Découvrez quelques réalisations illustrant mes compétences
@@ -71,7 +70,7 @@
 
         </div>
 
-        <div class="hero-image" data-aos="fade-left">
+        <div class="hero-image">
 
             <img src="images/photo.jpeg"
                  alt="Franck Huberson KANGAH">
@@ -84,45 +83,35 @@
 
     <section class="projects">
 
-        <h2 data-aos="fade-up">
+        <h2>
             Réalisations
         </h2>
 
         <div class="project-filters" aria-label="Filtrer les projets">
-            <button class="filter-btn active" type="button" data-filter="all">Tous</button>
-            <button class="filter-btn" type="button" data-filter="web">Web</button>
-            <button class="filter-btn" type="button" data-filter="data">Data &amp; IA</button>
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Tous</button>
+            <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+            <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data &amp; IA</button>
         </div>
         <div class="project-grid">
-            <article class="project-card" data-category="web"
-                     data-aos="zoom-in">
+            <article class="project-card" data-category="web">
 
                 <img src="images/projet2.png"
-                     alt="cmci">
+                     alt="Application de calcul de moyenne trimestrielle">
 
                 <div class="project-content">
 
-                    <h3>Calcul de Moyenne Trimestrielle</h3>
+                    <h3>Calcul de moyenne trimestrielle</h3>
 
                     <p>
-                        Application web développée avec Vue.js
-                        permettant de saisir les notes par matière,
-                        de calculer automatiquement la moyenne pondérée
-                        et de générer un bulletin imprimable.
+                        Application Vue.js pour saisir notes et coefficients, calculer
+                        moyennes et mentions, puis générer un bulletin trimestriel imprimable.
                     </p>
 
                     <div class="hero-buttons">
 
-                        <a href="https://franckhuberson.github.io/cmci/"
-                           class="btn">
+                        <a href="https://franckhuberson.github.io/cmci/" target="_blank" rel="noopener noreferrer" class="btn">
                             <i class="fas fa-file-alt"></i>
                             Visualiser le site
-                        </a>
-
-                        <a href="https://wa.me/2250749000009?text=Bonjour%20Franck%2C%20j%E2%80%99aimerais%20consulter%20le%20code%20source%20du%20projet%20de%20d%C3%A9tection%20de%20blanchiment.%20M%E2%80%99autorisez-vous%20%C3%A0%20y%20acc%C3%A9der%20%3F"
-                           target="_blank" rel="noopener noreferrer" class="btn secondary">
-                            <i class="fab fa-whatsapp"></i>
-                            WhatsApp
                         </a>
 
                     </div>
@@ -133,11 +122,10 @@
 
             <!-- Projet 1 -->
 
-            <article class="project-card" data-category="web"
-                     data-aos="zoom-in">
+            <article class="project-card" data-category="web">
 
                 <img src="images/projet1.png"
-                     alt="Plateforme E-commerce">
+                     alt="Plateforme d'actualités Amaya News">
 
 
                 <div class="project-content">
@@ -145,28 +133,18 @@
                     <h3>Amaya News</h3>
 
                     <p>
-                        Plateforme d'actualités développée
-                        avec React et Laravel permettant
-                        la publication et la consultation
-                        d'articles en ligne.
+                        Plateforme d'actualités créée pour une entreprise : collecte,
+                        traduction, édition et publication d'articles. La vidéo présente
+                        le projet; le code source reste privé.
                     </p>
 
-                    <div class="hero-buttons">
-
-                        <a href="videos/amaya_presentation.mp4"
-                        target="_blank"
-                        class="btn">
-                            <i class="fas fa-play"></i>
-                            Démo vidéo
-                        </a>
-
-                        <a href="https://wa.me/2250749000009?text=Bonjour%20Franck%2C%20j%E2%80%99aimerais%20consulter%20le%20code%20source%20du%20projet%20Amaya%20News.%20M%E2%80%99autorisez-vous%20%C3%A0%20y%20acc%C3%A9der%20%3F"
-                           target="_blank" rel="noopener noreferrer" class="btn secondary">
-                            <i class="fab fa-whatsapp"></i>
-                            WhatsApp
-                        </a>
-
-                    </div>
+                    <details class="project-demo">
+                        <summary>Voir la démonstration vidéo</summary>
+                        <video controls preload="none" poster="images/projet1.png">
+                            <source src="videos/amaya_presentation.mp4" type="video/mp4">
+                            Votre navigateur ne peut pas lire cette vidéo. <a href="videos/amaya_presentation.mp4">Ouvrir la démonstration</a>.
+                        </video>
+                    </details>
 
                 </div>
 
@@ -174,35 +152,26 @@
 
             <!-- Projet 3 -->
 
-            <article class="project-card" data-category="data"
-                     data-aos="zoom-in">
+            <article class="project-card" data-category="data">
 
                 <img src="images/projet3.png"
                      alt="Big Data Analytics">
 
                 <div class="project-content">
 
-                    <h3>Détection de Blanchiment</h3>
+                    <h3>Détection de transactions de blanchiment d'argent</h3>
 
                     <p>
-                        Projet de Master Big Data Analytics
-                        utilisant un modèle hybride
-                        LightGBM + GAT pour améliorer
-                        la détection de transactions suspectes.
+                        Projet de Master évalué chronologiquement sur SAML-D (9,5 millions
+                        de transactions). Le pipeline hybride utilise LightGBM pour la
+                        notation, puis un Graph Attention Network pour analyser les relations.
                     </p>
 
                     <div class="hero-buttons">
 
-                        <a href="mailto:mrkangah999@gmail.com?subject=Demande%20de%20pr%C3%A9sentation%20du%20projet%20%E2%80%94%20D%C3%A9tection%20de%20blanchiment&amp;body=Bonjour%20Franck%2C%0A%0APourriez-vous%20m%E2%80%99envoyer%20une%20pr%C3%A9sentation%20du%20projet%20de%20d%C3%A9tection%20de%20blanchiment%20%3F%0A%0AMerci%20!"
-                           class="btn">
-                            <i class="fas fa-file-alt"></i>
-                            Détails
-                        </a>
-
-                        <a href="https://wa.me/2250749000009?text=Bonjour%20Franck%2C%20j%E2%80%99aimerais%20consulter%20le%20code%20source%20du%20projet%20de%20d%C3%A9tection%20de%20blanchiment.%20M%E2%80%99autorisez-vous%20%C3%A0%20y%20acc%C3%A9der%20%3F"
-                           target="_blank" rel="noopener noreferrer" class="btn secondary">
-                            <i class="fab fa-whatsapp"></i>
-                            WhatsApp
+                        <a href="https://github.com/franckhuberson/lcb-ft" target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fab fa-github"></i>
+                            Voir le dépôt GitHub
                         </a>
 
                     </div>
@@ -219,34 +188,34 @@
 
     <section class="skills">
 
-        <h2 data-aos="fade-up">
+        <h2>
             Technologies Utilisées
         </h2>
 
         <div class="skills-grid">
 
-            <div class="skill-card" data-aos="fade-up">
+            <div class="skill-card">
                 <i class="fab fa-react"></i>
-                <h3>React / Next.js</h3>
-                <p>Interfaces modernes et performantes.</p>
+                <h3>Python et bibliothèques</h3>
+                <p>Jupyter, pandas, NumPy et analyse de données.</p>
             </div>
 
-            <div class="skill-card" data-aos="fade-up">
-                <i class="fab fa-laravel"></i>
-                <h3>Laravel</h3>
-                <p>Applications web robustes et sécurisées.</p>
+            <div class="skill-card">
+                <i class="fas fa-chart-column"></i>
+                <h3>Reporting et collecte</h3>
+                <p>Power BI, Excel, KoboToolbox et Google Forms.</p>
             </div>
 
-            <div class="skill-card" data-aos="fade-up">
+            <div class="skill-card">
                 <i class="fas fa-database"></i>
                 <h3>MySQL / MongoDB</h3>
-                <p>Gestion et exploitation des données.</p>
+                <p>SQL, PostgreSQL, MySQL et MongoDB.</p>
             </div>
 
-            <div class="skill-card" data-aos="fade-up">
-                <i class="fab fa-python"></i>
-                <h3>Python</h3>
-                <p>Data Science, IA et automatisation.</p>
+            <div class="skill-card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Développement et outils</h3>
+                <p>React, HTML/CSS, JavaScript, Docker, Git et MS Project.</p>
             </div>
 
         </div>
@@ -260,39 +229,29 @@
         <div class="social-icons">
 
             <a href="https://www.linkedin.com/in/franck-huberson-kangah-142415282"
-               target="_blank">
+               target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de Franck Huberson KANGAH">
                 <i class="fab fa-linkedin-in"></i>
             </a>
 
-            <a href="mailto:mrkangah999@gmail.com" aria-label="Envoyer un e-mail"><i class="fas fa-envelope"></i></a>
+            <a href="mailto:kouadio.kangah@uvci.edu.ci" aria-label="Envoyer un e-mail à kouadio.kangah@uvci.edu.ci"><i class="fas fa-envelope" aria-hidden="true"></i></a>
             <a href="https://wa.me/2250749000009" target="_blank" rel="noopener noreferrer" aria-label="Contacter sur WhatsApp"><i class="fab fa-whatsapp"></i></a>
 
 
         </div>
 
         <p>
-            © <span id="current-year"></span>
+            © <span data-current-year></span>
             Franck Huberson KANGAH
         </p>
 
         <p>
-            Développeur Full Stack & Data Scientist
+            Data Analyst junior · Big Data · Développement web
         </p>
 
     </footer>
 
     <script src="js/main.js"></script>
 
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-    <script>
-        AOS.init({
-            duration: 1000,
-            once: true
-        });
-    </script>
-
 </body>
 
 </html>
-```

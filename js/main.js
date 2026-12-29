@@ -2,8 +2,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const hamburger = document.querySelector('.hamburger');
     const navLinks = document.querySelector('.nav-links');
     if (hamburger && navLinks) {
-        hamburger.setAttribute('aria-label', 'Ouvrir le menu');
-        hamburger.setAttribute('aria-expanded', 'false');
         hamburger.addEventListener('click', () => {
             const open = navLinks.classList.toggle('active');
             hamburger.classList.toggle('active', open);
@@ -14,7 +12,15 @@ document.addEventListener('DOMContentLoaded', () => {
             navLinks.classList.remove('active');
             hamburger.classList.remove('active');
             hamburger.setAttribute('aria-expanded', 'false');
+            hamburger.setAttribute('aria-label', 'Ouvrir le menu');
         }));
+        document.addEventListener('keydown', event => {
+            if (event.key !== 'Escape') return;
+            navLinks.classList.remove('active');
+            hamburger.classList.remove('active');
+            hamburger.setAttribute('aria-expanded', 'false');
+            hamburger.setAttribute('aria-label', 'Ouvrir le menu');
+        });
     }
 
     const themeButton = document.querySelector('.theme-toggle');
@@ -37,7 +43,11 @@ document.addEventListener('DOMContentLoaded', () => {
         filters.addEventListener('click', event => {
             const button = event.target.closest('[data-filter]');
             if (!button) return;
-            filters.querySelectorAll('.filter-btn').forEach(item => item.classList.toggle('active', item === button));
+            filters.querySelectorAll('.filter-btn').forEach(item => {
+                const active = item === button;
+                item.classList.toggle('active', active);
+                item.setAttribute('aria-pressed', String(active));
+            });
             const category = button.dataset.filter;
             document.querySelectorAll('.project-card[data-category]').forEach(card => {
                 card.classList.toggle('is-hidden', category !== 'all' && card.dataset.category !== category);
